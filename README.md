@@ -1,44 +1,83 @@
-## Selected work
-
 <div align="center">
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=snehagouda697"><img src="https://www.gitskins.com/api/section/hero?username=snehagouda697&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182491202%3Fv%3D4" alt="snehagouda697 hero visual" /></a>
-</p>
+<img src="assets/hero.svg" alt="Animated pixel desk: monitor scrolling git commits, sleeping cat, ticking clock" width="100%" />
 
-<p><b>Freelance developer or consultant</b></p>
+<sub>The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
+
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-snehagouda697-0d1117?style=for-the-badge&logo=github&logoColor=4ade80)](https://github.com/snehagouda697)
 
 </div>
 
-## The idea behind the work
+---
 
-> Python Developer | C | SQL | HTML | CSS
-DSA (Python) enthusiast.
+## `> ABOUT`
+
+### Sneha Dattatrya Gouda
+
+Python Developer | C | SQL | HTML | CSS · DSA (Python) enthusiast.
 Always learning, always building. 🚀
 
-- 👥 **1** followers · **1** following
+> *Small, useful work over vague claims.*
 
-*Small, useful work over vague claims.*
-
-## Case studies
-
-<table>
-<tr><td width="32%"><b><a href="https://github.com/SnehaGouda697/Elan-Muse">Elan-Muse</a></b></td><td>An elegant multi-page lifestyle influencer website built with HTML5 and CSS3, featuring fashion, beauty, journal, and contact pages with a modern pastel-inspired UI.<br/><sub>HTML · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/SnehaGouda697/leetcode-DSA--Python">leetcode-DSA--Python</a></b></td><td>DSA Notes &amp; Python Solutions to Track My Progress<br/><sub>Python · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/SnehaGouda697/Pythonprojects">Pythonprojects</a></b></td><td>A collection of Python mini projects built using core programming concepts such as data types, strings, lists, tuples, sets, dictionaries, functions, loops, and conditional statements to strengthen problem-solving and Python fundamentals.<br/><sub>Python · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/SnehaGouda697/society-Doom">society-Doom</a></b></td><td>Society management dashboard with Angular 15, FastAPI and GraphQL. Monthly bills, community points and a Doom Meter for every flat.<br/><sub>SCSS · 0 stars</sub></td></tr>
-</table>
-
-## Creative toolkit
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `SCSS` ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-## Make something memorable
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=snehagouda697&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182491202%3Fv%3D4" alt="snehagouda697 social visual" />
+<p>
+  <img src="https://img.shields.io/badge/commits-47-4ade80?style=flat-square&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/pull%20reqs-1-4ade80?style=flat-square&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/best%20streak-3D-4ade80?style=flat-square&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/repositories-5-4ade80?style=flat-square&labelColor=0d1117" />
 </p>
 
-<a href="https://github.com/snehagouda697">GitHub</a>
+## `> PROJECTS`
 
-<p align="center"><sub>Sneha Dattatrya Gouda · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=snehagouda697">GitSkins</a></sub></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/SnehaGouda697/Elan-Muse">🟧 Elan-Muse</a></h4>
+An elegant multi-page lifestyle influencer website built with HTML5 and CSS3, featuring fashion, beauty, journal and contact pages with a modern pastel-inspired UI.<br/><br/>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" /> ⭐ 0
+</td>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/SnehaGouda697/leetcode-DSA--Python">🟦 leetcode-DSA--Python</a></h4>
+DSA notes &amp; Python solutions to track my progress.<br/><br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> ⭐ 0
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/SnehaGouda697/Pythonprojects">🟦 Pythonprojects</a></h4>
+A collection of Python mini projects built using core concepts: data types, strings, lists, tuples, sets, dictionaries, functions, loops and conditionals.<br/><br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> ⭐ 0
+</td>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/SnehaGouda697/society-Doom">🟪 society-Doom</a></h4>
+Society management dashboard with Angular 15, FastAPI and GraphQL. Monthly bills, community points and a Doom Meter for every flat.<br/><br/>
+<img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" /> ⭐ 0
+</td>
+</tr>
+</table>
+
+## `> TOOLKIT`
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+## `> ACTIVITY`
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/39d353/snehagouda697" alt="Contribution graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=snehagouda697&theme=dark&background=0d1117&ring=4ade80&fire=4ade80&currStreakLabel=4ade80&hide_border=true" alt="Streak stats" />
+</p>
+
+---
+
+<p align="center"><sub>Pixel Studio · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=footer&utm_content=snehagouda697">GitSkins</a></sub></p>
