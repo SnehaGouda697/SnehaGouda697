@@ -71,7 +71,7 @@ Society management dashboard with Angular 15, FastAPI and GraphQL. Monthly bills
 ## `> ACTIVITY`
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=snehagouda697&bg_color=000000&color=4ade80&line=4ade80&point=ffffff&area=true&area_color=4ade80&hide_border=true" alt="Activity graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/SnehaGouda697/SnehaGouda697/output/github-snake-dark.svg" alt="Contribution snake" width="100%" />
 </p>
 
 <p align="center">
