@@ -75,7 +75,7 @@ Society management dashboard with Angular 15, FastAPI and GraphQL. Monthly bills
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=snehagouda697&theme=dark&background=0d1117&ring=4ade80&fire=4ade80&currStreakLabel=4ade80&hide_border=true" alt="Streak stats" />
+  <img src="https://streak-stats.demolab.com?user=snehagouda697&theme=dark&background=0d1115&ring=4ade80&fire=4ade80&currStreakLabel=4ade80&hide_border=true" alt="Streak stats" />
 </p>
 
 ---
